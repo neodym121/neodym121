@@ -2,8 +2,8 @@ name: Update profile README
 
 on:
   schedule:
-    # раз в 3 дня в 12:00 по МСК (09:00 UTC)
-    - cron: "0 9 */3 * *"
+    # раз в неделю, по понедельникам в 12:00 по МСК (09:00 UTC)
+    - cron: "0 9 * * 1"
   workflow_dispatch:
   push:
     paths:
